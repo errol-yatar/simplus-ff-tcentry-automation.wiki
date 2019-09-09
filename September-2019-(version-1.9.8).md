@@ -2,9 +2,13 @@ Welcome to the September patch of Time Entry Automation (TEA). This is a minor p
 
 ## Time Entry Creation
 ### More validations!
+
 There is an error message going around in the Batch Run reports that caused an issue described here ([Issue #4](https://github.com/errol-yatar/simplus-ff-tcentry-automation/issues/4)) so we implemented a custom validation in trigger where users should not be able to create time entries for closed assignments, determined by the field `Closed for Time Entry` in the Project Assignment record for that user for that certain project.
 
 ## Lightning Component
+### New face-lift for the component
+The save button is now at the bottom of the form for easier UX, and the `Exclude from Time Entry Automation` checkbox is now separated from the other form elements for higher visibility.
+
 ### More verbose error message in the Lightning Component
 Previous implementation of the custom Lightning Component doesn't include the error message whenever the user encounters an error when creating a case time entry. We've added the much needed information in this iteration so they'll have an idea on what to do for the next step.
 
