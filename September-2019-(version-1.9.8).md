@@ -6,7 +6,7 @@ There is an error message going around in the Batch Run reports that caused an i
 
 ## Lightning Component
 ### More verbose error message in the Lightning Component
-Previous implementation of the custom Lightning Component doesn't include the error message whenever the user encounters an error when creating a case time entry, so they'll have an idea for the next step.
+Previous implementation of the custom Lightning Component doesn't include the error message whenever the user encounters an error when creating a case time entry. We've added the much needed information in this iteration so they'll have an idea on what to do for the next step.
 
 ![](https://i.imgur.com/mnm4UJW.png)
 
