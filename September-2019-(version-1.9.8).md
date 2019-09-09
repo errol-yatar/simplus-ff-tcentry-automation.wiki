@@ -1,4 +1,4 @@
-Welcome to the September patch of Time Entry Automation (TEA). This is a minor patch that has updates and bug fixes that hopes to resolve outstanding issues for the product.
+Welcome to the September patch of Time Entry Automation (TEA). This is a major patch that has updates and bug fixes that hopes to resolve outstanding issues for the product.
 
 ## Time Entry Creation
 ### More validations!
