@@ -15,4 +15,4 @@ Users should now be able to create case time entries correctly using the correct
 
 ## Batch Job
 ### Shiny new daisy-chained batch job logic
-The batch job now runs on a daisy-chained fashion, and each batch job now runs for each day of the current week. This implementation should resolve the issues described in [Issue #1](https://github.com/errol-yatar/simplus-ff-tcentry-automation/issues/1) and [Issue #2](https://github.com/errol-yatar/simplus-ff-tcentry-automation/issues/2)
+The batch job now runs on a daisy-chained fashion, and each batch job now runs for each day of the current week. This implementation should resolve the issues described in [Issue #1](https://github.com/errol-yatar/simplus-ff-tcentry-automation/issues/1) and [Issue #2](https://github.com/errol-yatar/simplus-ff-tcentry-automation/issues/2). The issue was caused by time entries for the same resource on a same assignment/case on the same day being evaluated on a separate batches. Since each batch resets the hours, the data recorded for the previous batch gets deleted.
